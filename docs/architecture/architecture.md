@@ -163,6 +163,8 @@ Sunday Learning Plannerが生成し、
 
 Saturday Step 0（Learning Progress Sync）が読み取る。
 
+v2.4.0以降、Sunday Learning Plannerは未完了（Done = false）の過去分も「引き継ぎ項目」として読み取り、引き継ぎ項目がある週は新規項目を最大1件に抑える。
+
 チェック（Done）は学習者本人がNotion上で手動で行う。
 
 ---
@@ -246,7 +248,7 @@ Notion
 
 ↓
 
-Learning Checklist (3–6 items)
+Learning Checklist (3–6 items, or 0–1 new when carry-over items exist)
 ```
 
 ---
@@ -422,7 +424,7 @@ docs/
 
 Current Version
 
-v2.3.1
+v2.4.0
 
 Status
 

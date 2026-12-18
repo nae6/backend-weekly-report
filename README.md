@@ -156,7 +156,8 @@ Claude writes the Sunday Learning Report
 Save to Notion
         │
         ▼
-Extract 3–6 action items → create Learning Checklist rows
+Extract action items → create Learning Checklist rows
+(3–6 normally; 0–1 new when unfinished items carry over)
 ```
 
 ---
@@ -202,6 +203,7 @@ Three sources from the original design (LY Tech Blog, Money Forward Developers, 
 ## Learning Checklist (new)
 
 - 3–6 concrete, checkable action items derived from that week's Learning Report
+- If earlier weeks' items are still unfinished, the plan is built around those instead and at most one new item is added
 - Checked off manually by the learner in Notion during the week
 - Read back every Saturday and reflected into the learner's profile
 
@@ -277,7 +279,7 @@ The `docs` directory contains the complete project documentation.
 Current Version
 
 ```text
-v2.3.1
+v2.4.0
 ```
 
 Status
@@ -349,6 +351,13 @@ Stable
 
 - Fixed Saturday Step 0.5 (GitHub activity sync), which had been silently skipped on every run: the learning repositories are now attached to the Saturday trigger, since routines can only reach repos attached to them
 - Corrected the v2.2.0 "repository-scoped environment" description
+
+---
+
+## v2.4.0 ✅
+
+- Sunday now reads unfinished Learning Checklist items from earlier weeks as carry-over items
+- When carry-over items exist, the week's plan centers on finishing them and adds at most one new task (no new checklist rows by default)
 
 ---
 

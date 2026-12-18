@@ -180,7 +180,7 @@ Save to Notion
 
 ↓
 
-Extract 3–6 Action Items
+Extract Action Items（通常3〜6件。引き継ぎ項目がある週は新規0〜1件）
 
 ↓
 
@@ -263,6 +263,8 @@ Learning Checklist（3〜6項目）
 ↓
 
 Saturday Step 0 で Learner Profile へ反映
+
+（未完了の項目は翌週のSundayが「引き継ぎ項目」として読み、新規項目より優先する — v2.4.0）
 ```
 
 Industry Reportは
@@ -397,7 +399,7 @@ Sunday Workflow
 
 Current Version
 
-v2.3.0
+v2.4.0
 
 Status
 
