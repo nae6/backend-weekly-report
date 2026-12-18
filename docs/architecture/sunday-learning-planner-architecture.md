@@ -45,7 +45,8 @@ Current Sprintあり                Current Sprintなし
                      Notion
                          │
                          ▼
-        Extract 3–6 action items
+  Extract action items (3–6, or 0–1 new
+   when carry-over items exist)
                          │
                          ▼
            Create Learning Checklist rows
@@ -65,7 +66,8 @@ Current Sprintあり                Current Sprintなし
 - 学習テーマ選定
 - 学習計画作成
 - Sunday Learning Report生成
-- Learning Checklist生成（3〜6項目）
+- 前週以前の未完了Learning Checklist項目（引き継ぎ項目）の取得（v2.4.0）
+- Learning Checklist生成（通常3〜6項目、引き継ぎ項目がある週は新規0〜1項目）
 - Notion保存
 
 対象外
@@ -186,6 +188,8 @@ Notionへ保存する。
 具体的で「終わった/終わっていない」を判定できる粒度の実践項目を
 
 3〜6件抽出し、Learning Checklistデータベースへ新規行として保存する。
+
+v2.4.0以降、前週以前の未完了項目（引き継ぎ項目）がある週は、その消化を計画の中心とし、新規作成はレポートで「【新規】」とした項目（最大1件）のみ。引き継ぎ項目と同じ・似た内容の行は作らない（[spec v2.4](../prompts/specification/sunday-learning-planner-spec-v2.4.md)）。
 
 各項目の初期状態は Done = false, Reflected = false。
 
@@ -333,8 +337,8 @@ Learning Planning
 
 Current Version
 
-v2.1.0
+v2.4.0
 
 Status
 
-Implementation Complete（Prompt埋め込み方式へ統一、AI Prompts Database依存を解消）
+Implementation Complete（引き継ぎ項目の優先を反映）

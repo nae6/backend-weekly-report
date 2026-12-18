@@ -4,6 +4,53 @@
 
 ---
 
+# v2.4.0
+
+## Release Date
+
+2026-12-18
+
+---
+
+## Overview
+
+Sunday Learning Plannerが、前週以前のLearning Checklistのうち未完了の項目（引き継ぎ項目）を読むようにしました。引き継ぎ項目がある週は、その消化を計画の中心とし、新しいタスクは極力追加しません。
+
+---
+
+# Changed
+
+## Sunday: Carry Over Items
+
+- 手順1-4を追加: Learning Checklistから `Done = false` かつ `Source Report Date` が実行日より前の項目を取得
+- SYSTEM PROMPTに `Carry Over Items Rules` を追加: 引き継ぎ項目がある週は新規タスクを最大1件に制限し、STEPに「【引き継ぎ】」「【新規】」を明記
+- 手順4: 引き継ぎ項目がある週は、Learning Checklistへの新規作成を「【新規】」の項目（0〜1件）のみにする。引き継ぎ項目がない週は従来どおり3〜6件
+- 手順5: 完了報告に引き継ぎ項目の件数と新規追加数を含める
+
+理由
+
+v2.3までは前週の達成状況を読まずに毎週3〜6件を追加していたため、未完了の項目が積み上がっていた。
+
+詳細は [spec v2.4](../prompts/specification/sunday-learning-planner-spec-v2.4.md) / [実装 v2.4](../prompts/implementations/sunday-learning-planner-v2.4.md)。
+
+---
+
+# Breaking Changes
+
+なし。Output Format（見出し構成）とNotionスキーマは変更していない。
+
+---
+
+# Current Version (as of v2.4.0)
+
+v2.4.0
+
+Status
+
+Stable
+
+---
+
 # v2.3.1
 
 ## Release Date
@@ -63,6 +110,8 @@ v2.3.1
 Status
 
 Stable
+
+(superseded by v2.4.0 — see top of this document for the current version)
 
 ---
 
